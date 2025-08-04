@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build_libffi_test",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "test_libffi.c",
+                "-o",
+                "test_libffi",
+                "-I/opt/homebrew/opt/libffi/include",
+                "-L/opt/homebrew/opt/libffi/lib",
+                "-lffi"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Builds test_libffi.c for debugging"
+        }
+    ]
+}
